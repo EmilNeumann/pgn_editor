@@ -12,6 +12,15 @@
    (3. Nc3)
    (3. Nf3 Bg7 4. e3 d6 5. Bd3 O-O 6. c3 Nc6 7. Nbd2 e5 8. dxe5 dxe5 9. Nxe5 Nxe5 10. Bxe5 Qxd3 11. Bxc7 Qb5 12. Qc2 Bf5 13. e4 Nxe4 14. Nxe4 Bxe4 15. Qxe4 Rfe8)
   3... Bg7)
+ (2. Nc3 d5 {transposes into 1... d5 2. Nc3 Nf6})
+ (2. e3)
+ (2. Bg5 {Trompowsky Attack})
+ (2. c3)
+ (2. g3 {Tartakower Attack})
+ (2. e4 {Omega Gambit})
+ (2. f3 {Paleface Attack})
+ (2. d5 {Pawn Push Variation})
+ (2. f4 {Canard Opening})
 2... g6 3. Nc3 Bg7
  (3... d5 {Grünfeld Defense})
 4. e4
@@ -54,7 +63,14 @@
          (14. g4)
         14... a6 15. a4 Bd7 16. Nf2 b5)
       8... Qa5)
-     (7. dxc5)
+     (7. dxc5 dxc5 8. Qxd8
+       (8. Bxc5)
+      8... Rxd8 9. Bxc5 Nc6 10. Nge2
+       (10. Nd5)
+       (10. Rd1)
+      10... b6 11. Ba3
+       (11. Be3)
+      11... --)
     7... e6 8. Qd2
      (8. Bd3 $6 8... exd5 9. cxd5 Nbd7 10. Nge2 Ne5 11. O-O {TODO}
        (11. Bc2 $2 11... b5 {TODO}))
