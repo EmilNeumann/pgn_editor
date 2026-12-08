@@ -10,7 +10,27 @@
  (3... Bc5 {Giuoco Piano}
   4. b4 {Evans Gambit}
   4... Bxb4 {Accepted}
-   (4... Bb6 {Declined})
+   (4... Bb6 {Declined}
+    5. a4
+     (5. O-O {TODO})
+     (5. Bb2 {Cordel Variation})
+    5... a6
+     (5... a5 6. b5 Nd4
+       (6... Nce7)
+      7. Nxd4 Bxd4
+       (7... exd4)
+      8. c3 Bb6
+       (8... Bc5 9. d4)
+      9. d4)
+     (5... Nxb4 6. a5 Bc5
+       (6... Bd4)
+      7. c3 Nc6 8. O-O)
+    6. Nc3 {Showalter Variation}
+    6... d6
+     (6... Nf6 7. Nd5
+       (7. O-O))
+     (6... Nxb4 7. Nxe5)
+    7. Nd5 Ba7)
    (4... Nxb4 5. c3 Nc6 {transposes into 4... Bxb4 5. c3 Bc5})
   5. c3 Bc5 {McDonnell Defense}
    (5... Ba5 {Main Line})
@@ -28,14 +48,136 @@
       9. c4 Nxd4 10. Nxd4 exd4 11. e5 Bxe5 12. f4)
     7. O-O)
    (5... Bf8 {Mayet Defense})
-  6. d4 exd4 7. cxd4
-   (7. O-O dxc3 $4
-    8. Bxf7+ Kxf7
-     (8... Kf8 9. Bxg8 Rxg8
-       (9... Kxg8 10. Qd5+)
-      10. Ng5)
-    9. Qd5+)
-  7... Bb4+)
+  6. d4 exd4 7. O-O
+   (7. cxd4 Bb4+)
+  7... dxc3 $4
+   (7... d6 8. cxd4 Bb6 9. Nc3 {TODO})
+   (7... Nf6 8. cxd4 Bb6
+     (8... Bb4 9. e5 {TODO})
+     (8... Be7 9. e5 {TODO})
+    9. e5 {TODO})
+  8. Bxf7+
+   (8. Qb3 Qe7 $6
+     (8... Qf6 9. Bg5 Qg6 10. Nxc3 {TODO})
+    9. Nxc3 Nf6 $2
+     (9... Na5 10. Qc2 Nxc4 11. Nd5 Qd6
+       (11... Qd8 12. Qxc4)
+      12. Qxc4)
+     (9... d6 10. Nd5 Qd7 {TODO: decide between Bb2 and Re1}
+       (10... Qd8 {TODO: decide between Bb2 and Re1}))
+    10. Nd5 $1 10... Nxd5 11. exd5 Na5 $2
+     (11... Nd4 12. Nxd4 Bxd4 13. Ba3 d6
+       (13... Qf6 14. Rae1+ Kd8
+         (14... Be5 15. f4)
+        15. Be7+ Qxe7 16. Rxe7 Kxe7)
+      14. Rae1 Be5 15. f4)
+     (11... Ne5 12. Nxe5 Qxe5 13. Ba3 Qd6 14. Rfe1+ Kf8
+       (14... Kd8 15. Bxc5 Qxc5 16. Qg3 Qxc4 17. Qg5+ f6 18. Qxg7)
+      15. Bxc5 Qxc5 16. d6 Qxd6 17. Bxf7 g6 18. Qc3)
+     (11... O-O 12. dxc6 dxc6 13. Re1 Qf6 14. Bb2 Qg6 15. Re5 Bd6 16. Rg5 Qh6 17. Qc3)
+    12. Qc3 Nxc4
+     (12... O-O 13. Bb2 Qf6 14. Qxa5 Qxb2 15. Qxc5)
+     (12... Bb4 13. Qxg7 Rf8
+       (13... Qf8 14. Qf6)
+      14. Bh6 {prepares Rfe1})
+    13. Qxg7
+     (13. Re1)
+    13... Qf8 $2
+     (13... Rf8 14. Re1)
+    14. Re1+ Be7
+     (14... Kd8 15. Bg5+)
+    15. Rxe7+ $3 15... Kxe7
+     (15... Kd8 $2 16. Qf6 c6
+       (16... Qg7 17. Qxg7 Rg8
+         (17... Kxe7 18. Bf4)
+        18. Qxf7 c6 19. Bf4)
+       (16... Qxe7 17. Qxh8+ Qe8 18. Bg5+ f6 19. Bxf6#)
+      17. d6 Nxd6 18. Re8+ $3 18... Kc7
+       (18... Kxe8 19. Bg5)
+      19. Qd8+ Kb8 20. Bf4 {threatens Qxc8#}
+      20... a6 21. Rb1 $3 21... Qxe8
+       (21... b5 22. Qb6#)
+       (21... Ka7 22. Qb6+ Kb8 23. Qxb7#)
+      22. Bxd6+ Ka7 23. Qb6#)
+    16. Bg5+ Kd6
+     (16... Ke8 17. Qf6)
+    17. Qf6+ Kc5
+     (17... Kxd5 18. Qd4+ Kc6
+       (18... Ke6 19. Re1+ Kf5
+         (19... Ne3 20. Qe5#)
+         (19... Ne5 20. Qxe5#)
+        20. Qe4#)
+      19. Qxc4+ Qc5
+       (19... Kb6 20. Rb1+ Qb4
+         (20... Ka5 21. Qb5#)
+        21. Rxb4 Ka5 22. Qb5#)
+       (19... Kd6 20. Rd1#)
+      20. Ne5+ Kd6
+       (20... Kb6 21. Rb1+)
+      21. Rd1+ Kxe5
+       (21... Qd5 22. Qxd5#)
+       (21... Qd4 22. Nxf7#)
+      22. Qxc5+ d5
+       (22... Ke4 23. Qd5#)
+       (22... Ke6 23. Qd5#)
+      23. Qxd5#)
+    18. Qd4+ Kb5
+     (18... Kd6 19. Bf4+ Ne5
+       (19... Ke7 20. Re1+ Ne3
+         (20... Ne5 21. Qxe5+ Kd8 22. Qxc7#)
+         (20... Kd8 21. Qf6+ Qe7 22. Qxe7#)
+        21. Rxe3+ Kd8 22. Qf6+ Qe7 23. Qxe7#)
+      20. Bxe5+ Ke7 21. Bf6+ Kd6
+       (21... Ke8 22. Qe5+ Qe7 23. Qxe7#)
+      22. Rc1)
+     (18... Kb4 19. Rb1+ Ka5
+       (19... Ka3 20. Qc3+ Ka4 {transposes into 19... Ka5 20. Qc3+ Ka4}
+         (20... Kxa2 21. Qa1#
+           (21. Qb3#)
+           (21. Ra1#)))
+      20. Qc3+ Ka4
+       (20... Ka6 21. Qxc4+ Ka5
+         (21... b5 22. Qxb5#)
+        22. Qb5#)
+       (20... Qb4 21. Qxb4+ Ka6 22. Qb5#)
+      21. Qb3+ Ka5 22. Qb5#)
+    19. Rb1+ Qb4
+     (19... Nb2 20. Qxb2+ Qb4
+       (20... Ka4 21. Qb3+
+         (21. Qb5+ Ka3 22. Qb3#)
+        21... Ka5 22. Qb5#)
+       (20... Kc5 21. Rc1+ Kxd5
+         (21... Kd6 22. Qe5#)
+        22. Qe5#)
+       (20... Kc4 21. Qd4#)
+      21. Qxb4+ Ka6 22. Qb5#)
+     (19... Ka4 20. Qxc4+)
+    20. Rxb4+ Kxb4
+     (20... Ka5 21. Qc5+ b5
+       (21... Ka6 22. Qb5#)
+      22. Qxb5#)
+     (20... Ka6 21. Qxc4+ Ka5
+       (21... b5 22. Qxb5#)
+      22. Qb5#)
+    21. Bd2+ Ka3
+     (21... Kb5 22. a4+ Ka6
+       (22... Kxa4 23. Qxc4+ Ka3 24. Bc1#)
+      23. Qxc4+ b5
+       (23... Kb6 24. a5#
+         (24. Qb5#))
+      24. Qxb5#)
+     (21... Ka4 22. Qxc4+ Ka3 23. Qb3#
+       (23. Bc1#))
+    22. Qxc4 Kb2 23. Qb3+ Ka1 24. Bc3#)
+  8... Kxf7
+   (8... Kf8 9. Bxg8 Rxg8
+     (9... Kxg8 10. Qd5+)
+    10. Ng5)
+  9. Qd5+ Ke8
+   (9... Kf8 10. Qxc5+)
+  10. Qh5+ g6
+   (10... Kf8 11. Qxc5+ {transposes into 9... Kf8 10. Qxc5+})
+  11. Qxc5 {TODO})
  (3... h6 {Anti-Fried Liver Defense}
   4. d4 exd4
    (4... d6 5. dxe5)

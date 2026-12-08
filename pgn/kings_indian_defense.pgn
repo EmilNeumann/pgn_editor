@@ -7,11 +7,51 @@
 [Result "*"]
 
 1. d4 Nf6 2. c4
- (2. Nf3)
+ (2. Nf3 g6 3. c4
+   (3. Bf4 {London System}
+    3... Bg7 4. e3
+     (4. Nc3)
+    4... O-O 5. Bd3
+     (5. Be2)
+     (5. h3)
+     (5. c3)
+     (5. Nbd2)
+    5... d6 6. c3
+     (6. Nbd2 c5 7. c3 cxd4 8. exd4
+       (8. cxd4 Nc6 )
+      8... e5 9. dxe5 dxe5 10. Nxe5 Nh5)
+     (6. O-O)
+    6... Nbd7 7. Nbd2
+     (7. Qc2 {TODO})
+     (7. O-O Qe8)
+    7... Re8 8. Qc2
+     (8. O-O e5 9. dxe5 dxe5 {TODO})
+    8... e5 9. dxe5 dxe5 10. Bg5
+     (10. Bg3 Nc5)
+     (10. Nxe5 Nxe5)
+    10... Nc5 11. Bc4
+     (11. Be2 Bf5)
+     (11. Bxf6 Nxd3+ 12. Ke2 Bxf6 13. Qxd3 Qxd3+ 14. Kxd3 e4+ 15. Nxe4 Bf5
+      16. Nd2 Rad8+ 17. Ke2 Bxe4 18. Nxe4 Rxe4)
+    11... Bf5 12. e4
+     (12. Qd1 Nd3+ 13. Bxd3 Bxd3)
+    12... Ncxe4 13. Nxe4 Bxe4 14. Qb3
+     (14. Qxe4 Nxe4 15. Bxd8 Raxd8 16. O-O Nd6 17. Bb3 e4)
+     (14. Bxf6 Bxc2 15. Bxd8 Raxd8)
+    14... Re7 15. Rd1 Qc8)
+   (3. e3)
+   (3. g3 {Przepiorka Variation})
+   (3. Bg5 {Torre Attack})
+   (3. Nc3)
+  3. --)
  (2. Bf4 g6 3. e3
    (3. Nc3)
-   (3. Nf3 Bg7 4. e3 d6 5. Bd3 O-O 6. c3 Nc6 7. Nbd2 e5 8. dxe5 dxe5 9. Nxe5 Nxe5 10. Bxe5 Qxd3 11. Bxc7 Qb5 12. Qc2 Bf5 13. e4 Nxe4 14. Nxe4 Bxe4 15. Qxe4 Rfe8)
-  3... Bg7)
+   (3. Nf3 {transposes into 2. Nf3 g6 3. Bf4}
+    3... Bg7 4. e3 d6 5. Bd3 O-O 6. c3 Nc6 7. Nbd2 e5 8. dxe5 dxe5 9. Nxe5 Nxe5 10. Bxe5 Qxd3 11. Bxc7 Qb5 12. Qc2 Bf5 13. e4 Nxe4 14. Nxe4 Bxe4 15. Qxe4 Rfe8)
+  3... Bg7 4. --
+   (4. Nf3 {transposes into 2. Nf3 g6 3. Bf4 Bg7 4. e3})
+   (4. Bd3)
+   (4. c3))
  (2. Nc3 d5 {transposes into 1... d5 2. Nc3 Nf6})
  (2. e3)
  (2. Bg5 {Trompowsky Attack})
@@ -21,7 +61,9 @@
  (2. f3 {Paleface Attack})
  (2. d5 {Pawn Push Variation})
  (2. f4 {Canard Opening})
-2... g6 3. Nc3 Bg7
+2... g6 3. Nc3
+ (3. Nf3 {transposes into 2. Nf3 g6 3. c4})
+3... Bg7
  (3... d5 {Grünfeld Defense})
 4. e4
  (4. Nf3 O-O 5. e4
